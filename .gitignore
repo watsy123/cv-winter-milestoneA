@@ -1,0 +1,23 @@
+# python
+__pycache__/
+*.pyc
+.venv/
+venv/
+.env
+
+# data & training outputs (DO NOT COMMIT)
+data/
+runs/
+weights/
+checkpoints/
+*.pth
+*.pt
+*.onnx
+
+# logs
+*.log
+*.tmp
+
+# IDE
+.vscode/
+.idea/
